@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="description" content="منصة تعليم الأطفال كتابي: تعلم القراءة واللغة العربية بطريقة تفاعلية وآمنة.">
+<meta name="keywords" content="تعليم الأطفال, منصة تعليمية, تعلم القراءة, تعلم العربية, Keetaby">
+<meta name="author" content="Keetaby">
+    <meta charset="UTF-8">
+ <title>منصة تعليم الأطفال - كـتابي</title>
+ <script src="validation.js"></script>
+  <link rel="stylesheet" href="main_style.css">
+  
+</head>
+<body>
+
+<div class="header">
+  <img src="logo.jpg" class="logo">
+  <div class="title">منصة تعليم الأطفال - كتابي</div>
+</div>
+
+<div class="container">
+  <p style="text-align:center;">اختر نوع المستخدم للمتابعة</p>
+
+<form action="redirect.php" method="POST" onsubmit="return validateMainForm();">
+
+    <label>الاسم الكامل</label>
+    <input type="text" name="full_name" id="full_Name">
+    <label>نوع المستخدم</label>
+    <select name="user_type" id="user_Type">
+      <option value="">-- اختر --</option>
+      <option value="Parent">ولي أمر</option>
+      <option value="Directeur">مدير</option>
+      <option value="Enseignant">معلّم</option>
+       <option value="Enfant">طفل</option>
+      <option value="Employe">موظف</option>
+    </select>
+
+    <button type="submit">متابعة</button>
+  </form>
+</div>
+
+<div class="footer">
+كتابي للتعلم الرقمي
+</div>
+
+</body>
+</html>

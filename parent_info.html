@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+ <title>منصة تعليم الأطفال - كـتابي</title>
+   <link rel="stylesheet" href="main_style.css">
+  <script src="validation.js"></script>
+</head>
+<body>
+
+<div class="header">
+  <img src="logo.jpg" class="logo">
+<div class="title">منصة تعليم الأطفال - كتابي</div>
+</div>
+
+<div class="container">
+  <h2>معلومات ولي الأمر</h2>
+  <p style="text-align:center;">
+    يرجى إدخال معلوماتك ثم الانتقال إلى نموذج تقييم المنصة
+  </p>
+<form action="save_parent.php" method="POST" onsubmit="return validateParentForm();">
+  
+<label>الاسم الكامل</label>
+<input type="text" name="full_name" id="name" >
+
+<label>البريد الإلكتروني</label>
+<input type="email" name="email" id="email" >
+<label>رقم الهاتف</label>
+<input type="tel" name="phone" id="tel" >
+
+
+<button type="submit">إرسال</button>
+
+</form>
+
+  <p id="parentMessage" style="text-align:center;"></p>
+
+  <div style="text-align:center; margin-top:15px;">
+    <a id="formLink" href="https://forms.gle/Lsu999LupU5oNwud7" target="_blank" style="display:none;">
+     Keetaby فتح نموذج تقييم منصة 
+    </a>
+  </div>
+</div>
+<div class="footer">
+كتابي للتعلم الرقمي
+</div>
+
+</body>
+</html>

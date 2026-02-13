@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+   <title>منصة تعليم الأطفال - كتابي</title>
+  <link rel="stylesheet" href="main_style.css">
+  <script src="validation.js"></script>
+</head>
+
+<body>
+
+<div class="header">
+  <img src="logo.jpg" class="logo">
+  <div class="title">منصة كتابي التعليمية للأطفال</div>
+</div>
+
+<div class="container">
+
+  <h2>مرحبا بك في عالم التعلم </h2>
+
+  <form action="save_student.php" method="POST" onsubmit="return validateChildForm();">
+
+    <label>اسم الطفل</label>
+    <input type="text" name="student_name" id="student_name" >
+
+    <label>العمر</label>
+    <input type="number" name="age" id="age" >
+
+<label>المستوى</label>
+<select name="level" id="level">
+<option value="">-- اختر المستوى--</option>
+<option value="Niv Maternelle">الروضة</option>
+<option value="Niv Preparatoire">التحضيري</option>
+<option value="niv 1">المستوى 1</option>
+<option value="niv 2">المستوى 2</option>
+<option value="niv 3">المستوى 3</option>
+<option value="niv 4">المستوى 4</option>
+<option value="niv 5">المستوى 5</option>
+<option value="niv 6">المستوى 6</option>
+<option value="niv 7">المستوى 7</option>
+<option value="niv 8">المستوى 8</option>
+</select>
+
+
+    <button type="submit" class="btn-start">
+      ابدأ التعلم الآن 
+    </button>
+
+  </form>
+
+</div>
+<div class="footer">
+كتابي للتعلم الرقمي
+</div>
+
+</body>

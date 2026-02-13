@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>منصة تعليم الأطفال - كتابي</title>
+  <link rel="stylesheet" href="main_style.css">
+  <script src="validation.js"></script>
+</head>
+<body>
+
+<div class="header">
+  <img src="logo.jpg" class="logo">
+<div class="title">منصة تعليم الأطفال - كتابي</div>
+</div>
+
+<div class="container">
+  <h2>تسجيل وقت العمل</h2>
+  <p style="text-align:center;">
+    أدخل وقت البداية والنهاية وسيقوم النظام بحساب عدد الساعات تلقائيًا
+  </p>
+
+  <form action="save_work.php" method="POST" onsubmit="validateEmployeeForm();">
+
+    <label>الاسم الكامل</label>
+    <input type="text" id="employeeName" name="full_name">
+
+    <label>البريد الإلكتروني</label>
+    <input type="email" id="employeeEmail" name="email_address">
+
+    <label>وقت بداية العمل</label>
+    <input type="time" id="startTime" name="start_time">
+
+    <label>وقت نهاية العمل</label>
+    <input type="time" id="endTime" name="end_time">
+    <label>سعر الساعة (دينار)</label>
+    <input type="number" name="price_hour" step="0.1" id="price_hour">
+    <button type="submit">حساب وحفظ الساعات</button>
+  </form>
+
+  <p id="employeeMessage" style="text-align:center;"></p>
+</div>
+
+
+<div class="footer">
+كتابي للتعلم الرقمي
+</div>
+
+</body>
+</html>
